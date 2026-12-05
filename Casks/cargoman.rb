@@ -1,6 +1,6 @@
 cask "cargoman" do
   version "0.2.0-alpha"
-  sha256 "e9781eefe51ddf603411b8cb5b90084aba3c9ffe6136e0c316ec12e26de4a494"
+  sha256 "4735247081c120a3872a9e341545e84f399001858658d6b14cfe0d4b7d538ea6"
 
   url "https://github.com/thecoderacer/cargoman/releases/download/v#{version}/Cargoman_0.2.0-alpha_aarch64.dmg"
   name "Cargoman"
