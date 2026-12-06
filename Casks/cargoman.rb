@@ -1,8 +1,8 @@
 cask "cargoman" do
-  version "0.3.1-alpha"
-  sha256 "ca23a2f46d32c648fbdf55d4e6aa555b63835aae534ed88ca408d783d044097c"
+  version "0.3.2-alpha"
+  sha256 "fbe68381afe9cd086007665a14b5f7591d82cb865199c8b11651374c0cb944d3"
 
-  url "https://github.com/thecoderacer/cargoman/releases/download/v#{version}/Cargoman_0.3.1-alpha_aarch64.dmg"
+  url "https://github.com/thecoderacer/cargoman/releases/download/v#{version}/Cargoman_0.3.2-alpha_aarch64.dmg"
   name "Cargoman"
   desc "Fast, minimalist native macOS API client built with Rust and Tauri"
   homepage "https://github.com/thecoderacer/cargoman"
