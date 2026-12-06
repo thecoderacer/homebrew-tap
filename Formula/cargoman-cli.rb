@@ -1,9 +1,9 @@
 class CargomanCli < Formula
   desc "Fast, standalone Rust CLI companion for running Cargoman API collections"
   homepage "https://github.com/thecoderacer/cargoman"
-  version "0.3.0-alpha"
+  version "0.3.1-alpha"
   url "https://github.com/thecoderacer/cargoman/releases/download/v#{version}/cargoman-cli-macos-arm64.tar.gz"
-  sha256 "bcb9ef578448125c9614b74d2079c7cb30dd4d7b8c8dac43a6c73c1bfc4d8645"
+  sha256 "c2e32a59eef162db10f39676555e0415d8cfbe839f48e2619d0dd8c0343c0a2b"
   license "MIT"
 
   def install
